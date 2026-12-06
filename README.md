@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Yuvapriya 👋
 
-<!--
-**yuvapriya-s/yuvapriya-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | M.Sc. Mathematics graduate | Sivagangai, Tamil Nadu
 
-Here are some ideas to get you started:
+I work with SQL, Power BI and Python to turn raw data into dashboards and insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+SQL (SQLite) · Power BI (DAX) · Python (pandas, EDA, web scraping) · Excel
+
+## Projects
+| Project | Tools | What it shows |
+|---|---|---|
+| [Pizza Sales Analysis](link-to-repo) | SQLite, Power BI | 13 SQL queries and a 2-page dashboard on 21,350 orders |
+| [Procure-to-Pay Dashboard](link-to-repo) | Python, Power BI | Vendor and invoice analytics from ERP data |
+| [Live Weather & AQI Dashboard](link-to-repo) | Python API, Power BI | Live data with CPCB AQI calculated in DAX |
+| [Naukri Job Scraping](link-to-repo) | Python | Data analyst job listings scraped and analysed |
+
+## Contact
+- Email: yuvamy16@gmail.com
+- LinkedIn: [www.linkedin.com/in/yuvapriya-subramanian-78792227b]
